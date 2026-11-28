@@ -38,4 +38,42 @@ export const SEARCH_SECTIONS = [
     // otherwise the section by its class.
     target: "#contact, .contact-section",
   },
+
+    // 2026-11-27: Features sections
+  {
+    id: "features",
+    name: "Features",
+    description: "What you can do with Better Every Day",
+    keywords: ["feature", "tools"],
+    target: "#features",
+  },
+  {
+    id: "continuity",
+    name: "Continuity",
+    description: "Bring your data wherever you are.",
+    keywords: ["sync", "offline", "account", "devices", "browsers", "data"],
+    target: "#feature-continuity",
+  },
+  {
+    id: "congruence",
+    name: "Congruence",
+    description:
+      "The alignment of who you are, who you want to be, and what you do every day.",
+    keywords: ["focus", "planning", "recharge", "workspace", "background", "appearance"],
+    target: "#feature-congruence",
+  },
+  {
+    id: "calendar",
+    name: "Calendar",
+    description: "Plan your day, week, month, and life.",
+    keywords: ["tasks", "schedule", "checklist", "overdue", "google calendar", "notifications"],
+    target: "#feature-calendar",
+  },
+  {
+    id: "journeys",
+    name: "Journeys",
+    description: "Track a goal from start to completion.",
+    keywords: ["journey", "goals", "progress", "block editor", "task cards", "sessions", "reminders"],
+    target: "#feature-journeys",
+  },
 ];

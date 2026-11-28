@@ -6,7 +6,7 @@ import Search from "./Search.jsx";
 
 // Where the logo goes. (Your Hero button links use bettereveryday.study; change
 // this one line if the home page should be that domain instead.)
-const HOME_URL = "https://bettereveryday.study";
+const HOME_URL = "https://bettereveryday.study/#/congruence";
 
 export default function Navbar() {
   const navRef = useRef(null);

@@ -516,3 +516,81 @@
     transition: none;
   }
 }
+
+/* 2026-11-27: Features section. A brown section holding stacked, full-width
+   feature sections that alternate light beige and wood brown.
+   Selectors start with .website so the reset in index.css
+   (.website *) can't remove the padding, whichever file loads first. */
+.website .features-section {
+  /* 2026-11-27: Features colors, adjust these to retune the section */
+  --features-bg: #5a4334;
+  --features-border: #8c6f56;
+  --features-heading: #f3e9d8;
+  --feature-border: #8c6f56;
+  --feature-light-bg: #e8d8bc;
+  --feature-light-text: #3b2c21;
+  --feature-dark-bg: #3f2b1c;
+  --feature-dark-text: #fefefe;
+
+  width: 100%;
+  /* 2026-11-27: smaller padding so the features fill the space */
+  padding: var(--space-md);
+  background: var(--features-bg);
+  border: var(--border-width) solid var(--features-border);
+  border-radius: var(--radius-md);
+}
+
+.website .features-heading {
+  color: var(--features-heading);
+  padding: var(--space-xs) var(--space-sm);
+}
+
+/* 2026-11-27: one column, so features only stack vertically */
+.website .features-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: var(--space-sm);
+}
+
+/* 2026-11-27: light beige (1st, 3rd, ...) */
+.website .feature-block {
+  --feature-text: var(--feature-light-text);
+  width: 100%;
+  padding: var(--module-padding);
+  background: var(--feature-light-bg);
+  border: var(--border-width) solid var(--feature-border);
+  border-radius: var(--radius-md);
+}
+
+/* 2026-11-27: wood brown (2nd, 4th, ...) */
+.website .feature-block:nth-child(even) {
+  --feature-text: var(--feature-dark-text);
+  background: var(--feature-dark-bg);
+}
+
+.website .feature-block .website-h2,
+.website .feature-block .website-p {
+  color: var(--feature-text);
+  /* 2026-11-27: text uses the full width and only wraps at the section edge */
+  width: 100%;
+  max-width: none;
+  overflow-wrap: break-word;
+}
+
+.website .feature-block .website-p {
+  margin-top: var(--space-md);
+}
+
+.website .feature-block .feature-intro {
+  margin-top: var(--space-sm);
+  font-size: var(--font-size-h3);
+  font-weight: 600;
+}
+
+/* 2026-11-27: less inner padding on phones to leave room for text */
+@media (max-width: 480px) {
+  .website .feature-block {
+    padding: var(--space-lg) var(--space-md);
+  }
+}

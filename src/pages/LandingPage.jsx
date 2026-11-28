@@ -2,6 +2,8 @@ import GradientBackground from "../components/GradientBackground.jsx";
 import GradientControls from "../components/GradientControls.jsx";
 // 2026-11-13: import the new Hero component
 import Hero from "../components/Hero.jsx";
+// 2026-11-27: import the Features section
+import Features from "../components/Features.jsx";
 import Contact from "../components/Contact.jsx";
 // 2026-11-14: website navbar (logo + search)
 import Navbar from "../components/Navbar.jsx";
@@ -57,6 +59,8 @@ export default function LandingPage() {
               .
             </p>
           </section>
+          {/* 2026-11-27: Features sits between About and Contact */}
+          <Features />
            {/* 2026-11-13: Contact is the last module on the page */}
           <Contact />
         </div>
